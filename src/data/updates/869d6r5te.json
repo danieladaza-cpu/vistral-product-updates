@@ -1,0 +1,24 @@
+{
+  "id": "869d6r5te",
+  "date": "2026-03-27",
+  "module": "AI Squad",
+  "author": "Ignacio De La Cuba",
+  "departments": {
+    "ops": [],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "",
+    "thumbnailUrl": "/updates/869d6r5te.png"
+  },
+  "content": {
+    "es": {
+      "tldr": "Predicción de plusvalía a 3 años en InvestMap, con modelo predictivo y explicabilidad de factores.",
+      "body": "### Contexto y Problema\n\nProyectar la plusvalía de una zona dependía de una mezcla de heurísticas, comparables manuales y juicio experto. Esto hacía las proyecciones poco reproducibles entre analistas, difíciles de defender frente a comité y casi imposibles de auditar a posteriori. Sin un modelo único y explicable, era complicado priorizar zonas de forma sistemática y comunicar la tesis con confianza al inversor.\n\n### La Solución: Predicción de Plusvalía con Modelo Propio\n\nIncorporamos a InvestMap un **modelo predictivo de plusvalía a 3 años**, integrado de forma nativa en la ficha de zona y construido sobre el dataset centralizado de la plataforma.\n\n- **Predicción cuantitativa:** la zona muestra una proyección de crecimiento de plusvalía a 3 años junto al precio €/m² resultante, con la métrica de precisión del modelo claramente visible.\n- **Explicabilidad incorporada:** desglose de los principales factores que el modelo ha utilizado para justificar la predicción (variación de ingresos, población, precios de venta y de renta), con su contribución relativa.\n- **Datos siempre frescos:** la predicción se recalcula sobre la última versión de los datos de InvestMap, alineada con el resto de vistas (oferta, comparador, base de datos).\n- **Trazabilidad de fuentes:** cada predicción cita explícitamente las fuentes (INE, modelo PropHero) para reforzar la defensa frente a comité.\n\n### Impacto Esperado\n\n- **Tesis de inversión más sólidas:** las decisiones se apoyan en un modelo único y reproducible, no en ejercicios manuales.\n- **Priorización sistemática de zonas:** el equipo puede ranking-ear y filtrar por crecimiento esperado de manera consistente.\n- **Mayor confianza en comité:** la explicabilidad por factor permite responder rápidamente a preguntas sobre el porqué de la proyección.\n- **Base para nuevos modelos:** este primer modelo abre el camino a nuevas predicciones (alquiler, demanda, riesgo) sobre la misma infraestructura."
+    },
+    "en": {
+      "tldr": "3-year capital gains prediction in InvestMap, powered by our predictive model with factor explainability.",
+      "body": "### Context and Problem\n\nProjecting the capital gains of a zone relied on a mix of heuristics, manual comparables and expert judgment. This made projections hardly reproducible across analysts, hard to defend in committee and almost impossible to audit after the fact. Without a single, explainable model, it was difficult to prioritize zones in a systematic way and to communicate the thesis with confidence to the investor.\n\n### The Solution: Capital Gains Prediction with In-House Model\n\nWe added to InvestMap a **3-year capital gains predictive model**, natively integrated in the zone page and built on top of the platform's centralized dataset.\n\n- **Quantitative prediction:** the zone shows a 3-year capital gains projection along with the resulting €/m² price, with the model's precision metric clearly visible.\n- **Built-in explainability:** breakdown of the main factors the model has used to justify the prediction (income variation, population, sale and rental prices), with their relative contribution.\n- **Always-fresh data:** the prediction is recomputed on the latest InvestMap data, aligned with the rest of the views (supply, comparator, database).\n- **Source traceability:** every prediction explicitly cites its sources (INE, PropHero model) to strengthen the case in committee.\n\n### Expected Impact\n\n- **Stronger investment theses:** decisions rely on a single, reproducible model rather than manual exercises.\n- **Systematic zone prioritization:** the team can rank and filter by expected growth in a consistent way.\n- **Higher committee confidence:** factor-level explainability allows quick answers to questions about why a projection is what it is.\n- **Foundation for new models:** this first model paves the way for new predictions (rental, demand, risk) on top of the same infrastructure."
+    }
+  }
+}

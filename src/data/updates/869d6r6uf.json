@@ -1,0 +1,24 @@
+{
+  "id": "869d6r6uf",
+  "date": "2026-02-03",
+  "module": "AI Squad",
+  "author": "Ignacio De La Cuba",
+  "departments": {
+    "ops": [],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "",
+    "thumbnailUrl": "/updates/869d6r6uf.png"
+  },
+  "content": {
+    "es": {
+      "tldr": "Botón de reporte de incidencias y mejoras en InvestMap, integrado con ClickUp.",
+      "body": "### Contexto y Problema\n\nCuando un usuario detectaba un bug o se le ocurría una mejora dentro de InvestMap, no había una forma directa de reportarlo desde la propia plataforma. El feedback se perdía en mensajes de Slack, emails sueltos o conversaciones de pasillo, sin contexto técnico (página, sesión) y sin entrar en el pipeline de producto. El resultado: incidencias que tardaban en llegar, falta de trazabilidad y poca visibilidad sobre el estado real del producto.\n\n### La Solución: Reporte Integrado con ClickUp\n\nIncorporamos un **botón de \"Reportar Problema\"** disponible en toda la plataforma, conectado directamente con el pipeline de tickets de ClickUp del equipo de producto.\n\n- **Reporte en contexto:** el formulario captura automáticamente la página desde la que se reporta, eliminando la fricción de explicar dónde ha ocurrido el problema.\n- **Tipología clara:** el usuario indica si se trata de un *Bug / Fallo* (algo no funciona como debería) o de una *Mejora / Sugerencia* (idea para mejorar la plataforma), permitiendo segmentar el backlog desde el origen.\n- **Descripción libre:** un campo de texto recoge la descripción del problema o de la propuesta de mejora con el detalle que el usuario considere necesario.\n- **Sincronización con ClickUp:** cada reporte se envía automáticamente al pipeline de tickets en ClickUp, donde el equipo de producto lo prioriza, asigna y le da seguimiento sin pasos manuales intermedios.\n\n### Impacto Esperado\n\n- **Feedback que no se pierde:** los problemas y mejoras se capturan en el momento exacto en el que se detectan, en lugar de quedarse en canales informales.\n- **Mejor priorización del backlog:** la separación entre bugs y mejoras desde el origen da al equipo de producto una visión más limpia de lo que es deuda vs nuevas ideas.\n- **Trazabilidad real:** todos los reportes viven en ClickUp, con estado, asignación y timeline, y son auditables.\n- **Cierre del loop con el usuario:** al estar en el pipeline oficial, el equipo puede cerrar el círculo comunicando al reporter cuando una incidencia se resuelve o una mejora se lanza."
+    },
+    "en": {
+      "tldr": "In-product issue and feedback button in InvestMap, integrated with ClickUp.",
+      "body": "### Context and Problem\n\nWhen a user spotted a bug or had an improvement idea inside InvestMap, there was no direct way to report it from the platform itself. Feedback got scattered across Slack messages, one-off emails or hallway conversations, without technical context (page, session) and without entering the product pipeline. The result: issues took time to surface, traceability was poor, and the team had limited visibility on the real state of the product.\n\n### The Solution: In-Product Reporting Integrated with ClickUp\n\nWe added a **\"Report Issue\" button** available across the platform, connected directly to the product team's ClickUp ticket pipeline.\n\n- **Reports in context:** the form automatically captures the page the user is on, removing the friction of explaining where the problem happened.\n- **Clear typing:** the user indicates whether it's a *Bug* (something is not working as it should) or an *Improvement / Suggestion* (an idea to make the platform better), allowing the backlog to be segmented from the source.\n- **Free-form description:** a text field captures the description of the issue or the improvement proposal with the level of detail the user considers necessary.\n- **ClickUp sync:** every report is automatically pushed to the ClickUp ticket pipeline, where the product team prioritizes, assigns and follows up without manual intermediate steps.\n\n### Expected Impact\n\n- **Feedback that does not get lost:** issues and improvements are captured at the exact moment they are detected, instead of staying in informal channels.\n- **Sharper backlog prioritization:** separating bugs from improvements at the source gives the product team a cleaner view of what is debt vs new ideas.\n- **Real traceability:** all reports live in ClickUp, with status, assignment and timeline, and are auditable.\n- **Closing the loop with users:** because reports live in the official pipeline, the team can close the loop with the reporter when an issue is fixed or an improvement is shipped."
+    }
+  }
+}

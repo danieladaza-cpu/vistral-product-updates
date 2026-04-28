@@ -1,0 +1,24 @@
+{
+  "id": "869d6r7vg",
+  "date": "2026-04-06",
+  "module": "AI Agents",
+  "author": "Ignacio De La Cuba",
+  "departments": {
+    "ops": [],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "",
+    "thumbnailUrl": "/updates/869d6r7vg.png"
+  },
+  "content": {
+    "es": {
+      "tldr": "Sales Agent (ValerIA): integrado con los sistemas de PropHero y con pipeline de escalado humano para casos críticos.",
+      "body": "### Contexto y Problema\n\nEl Sales Agent dependía de flujos de HubSpot heterogéneos y de una codebase no estandarizada, lo que generaba alta carga de mantenimiento. Además, los casos críticos (frustración, intención de compra inmediata, peticiones de baja de datos) no tenían un escalado claro al equipo humano, así que se resolvían tarde o se perdían en el pipeline.\n\n### La Solución: Sales Agent estable y con escalado humano\n\n- **Integración con los sistemas de PropHero:** el Sales Agent queda totalmente integrado en el flujo del SDR, con HubSpot como fuente única de verdad.\n- **Flujos de HubSpot saneados y codebase estandarizada:** rutas redefinidas y código alineado al core común de agentes, lo que da un proceso estable y con mantenimiento mínimo.\n- **Pipeline de tickets para escalado:** los casos críticos (frustración, intención de compra inmediata, peticiones de baja de datos, etc.) se enrutan automáticamente al equipo humano para intervención inmediata.\n\n### Impacto Esperado\n\n- **Menos churn en casos sensibles:** los puntos críticos no se quedan sin respuesta humana.\n- **Ciclo de venta más corto:** las intenciones de compra inmediata se atienden al instante.\n- **Operación más estable:** menos mantenimiento sobre el agente, más capacidad para iterar producto."
+    },
+    "en": {
+      "tldr": "Sales Agent (ValerIA): integrated with PropHero's systems and a human-escalation pipeline for critical cases.",
+      "body": "### Context and Problem\n\nThe Sales Agent relied on heterogeneous HubSpot flows and a non-standardized codebase, which created a heavy maintenance load. On top of that, critical cases (frustration, immediate purchase intent, data deletion requests) had no clear escalation path to the human team, so they were handled late or lost in the pipeline.\n\n### The Solution: Stable Sales Agent with Human Escalation\n\n- **Integrated with PropHero's systems:** the Sales Agent is now fully integrated into the SDR workflow, with HubSpot as the single source of truth.\n- **Cleaned-up HubSpot flows and standardized codebase:** redefined routes and code aligned with the shared agent core, delivering a stable process with minimal maintenance.\n- **Tickets pipeline for escalation:** critical cases (frustration, immediate purchase intent, data deletion requests, etc.) are automatically routed to the human team for immediate intervention.\n\n### Expected Impact\n\n- **Less churn on sensitive cases:** critical moments do not go without human response.\n- **Shorter sales cycle:** immediate purchase intent is handled instantly.\n- **More stable operation:** less maintenance on the agent, more capacity to iterate on the product."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.next/
+dist/
+build/
+
+# Environment & Secrets
+.env*
+**/*.pem
+**/*.key
+**/credentials*
+**/*secret*
+**/*password*
+
+# Logs & Temp
+*.log
+*.tmp
+.cache/
+.temp/
+
+# Supabase temp
+node_modules/supabase/.temp/
+
+# Large assets (opcional, según necesidad)
+public/assets/large/

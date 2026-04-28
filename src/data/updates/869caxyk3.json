@@ -1,0 +1,29 @@
+{
+  "id": "869caxyk3",
+  "date": "2026-03-03",
+  "module": "CX",
+  "author": "Macarena Cabrales",
+  "departments": {
+    "ops": [
+      "Property Coach"
+    ],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "https://drive.google.com/file/d/1ul3ddj6C4SCFWZ43umymW2jh0s5ywU-B/view?usp=sharing",
+    "thumbnailUrl": "https://drive.google.com/file/d/1ul3ddj6C4SCFWZ43umymW2jh0s5ywU-B/view?usp=sharing"
+  },
+  "content": {
+    "es": {
+      "tldr": "Asignación de Propiedades en HubSpot",
+      "body": "### 🎯 Contexto y Problema\n\nDurante la fase Engagement → Exchange, la asignación de propiedades estaba fragmentada entre HubSpot, Airtable y comunicaciones ad-hoc, sin un sistema único que definiera claramente qué propiedad estaba realmente activa y avanzando.\n\nComo resultado, los Property Coaches tenían dificultades para gestionar las asignaciones con confianza, lo que generaba:\n\n- Duplicaciones manuales\n\n- Errores de ejecución\n\n- Contexto de propiedad desactualizado\n\n- Retrasos en el avance de la operación\n\n### 🛠️ La Solución: Funcionamiento\n\nHubSpot pasa a ser la única fuente de verdad para la asignación de propiedades.\n\n**Los Coaches asignan y gestionan las propiedades directamente en HubSpot (Listing ↔ Deal).**\nA partir de ahí, el sistema se encarga del resto:\n\nSe crea automáticamente una transacción activa en Airtable\n\nSi se elimina una propiedad, la transacción se cancela automáticamente\n\nLa app del inversor refleja el cambio de forma instantánea.\n\n\n### 🚀 Impacto Esperado\n\n- **Eficiencia Operativa** → Reducción del seguimiento manual de propiedades fuera de HubSpot.\nLos Coaches actúan una vez y el sistema se encarga del resto.\n\n- **Tiempo hasta Exchange-Ready** → Progresión más rápida gracias a una asignación clara de propiedad y estado.\n\n- **Precisión en la ejecución** → Reducción de errores causados por contexto incorrecto o desactualizado de la propiedad.\n\n\n\n\n\n"
+    },
+    "en": {
+      "tldr": "Property Assignment In HubSpot ",
+      "body": "### 🎯 Context and Problem\nDuring the Engagement → Exchange phase, property assignment was fragmented across HubSpot, Airtable, and ad-hoc communication, with no single system clearly defining which property was truly active and progressing.\nAs a result, Property Coaches struggled to manage assignments confidently, leading to:\nManual duplication\nExecution errors\nOutdated property context\nDelays in progression\n\n### 🛠️ The Solution: How It Works\n\nHubSpot is now the single source of truth for property assignment.\n**Coaches assign and manage properties directly in HubSpot (Listing ↔ Deal).**\n From there, the system handles the rest:\nAn active transaction is automatically created in Airtable\nIf a property is removed, the transaction is automatically cancelled\nThe investor app reflects the update instantly\n\n   **One action. Fully synced. Fully visible.**\n\n\n### 🚀 Expected Impact\n\n- **Operational Efficiency**→ Reduction in manual property tracking outside HubSpot. Coaches act once — the system handles the rest.\n\n- **Time to Exchange-Ready** →Faster progression due to clear property ownership and status\n\n- **Execution Accuracy** →Reduction in errors caused by incorrect or outdated property context. Assigned properties appear in real time."
+    }
+  },
+  "attachments": [
+    "https://eqfmyldm9kpf7jzo.public.blob.vercel-storage.com/attachments/1773071945338-image%20%283%29.png"
+  ]
+}

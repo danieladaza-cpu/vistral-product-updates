@@ -1,0 +1,24 @@
+{
+  "id": "869d1sinc",
+  "date": "2026-04-23",
+  "module": "AI Agents",
+  "author": "Ignacio De La Cuba",
+  "departments": {
+    "ops": [],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "",
+    "thumbnailUrl": "/updates/869d1sinc.png"
+  },
+  "content": {
+    "es": {
+      "tldr": "Agente de incidencias en Slack: MVP interno para testear captura y tickets antes del canal final.",
+      "body": "### Qué estamos anunciando\n\nHemos lanzado la **primera versión** del **agente de incidencias** en **Slack**. Es un **MVP orientado a prueba interna**: el equipo puede abrir y seguir incidencias conversando con el bot en el canal donde ya trabaja, para validar recogida de datos y calidad de salida antes de llevar el flujo al entorno con inquilinos y partners.\n\n### Por qué Slack primero\n\nSlack nos sirve como **entorno de testeo** (rápido, controlado, con el mismo hilo como contexto). **No sustituye** el canal donde estos flujos encajan a largo plazo con el ecosistema externo; la **integración en WhatsApp** sigue en el **roadmap**.\n\n### Qué incluye esta v0\n\n- **Apertura y seguimiento** de incidencias por conversación en Slack.\n- Salida **alineada con el pipeline de tickets** (enrutado y estado en sync).\n- Mismo **core de agentes** que el resto de la plataforma.\n\n### Qué esperamos validar\n\nQue la conversación **no pierda detalle** al pasar de “algo ha pasado” a un ticket con datos útiles, y que el flujo aguante el día a día del equipo antes de exponerlo fuera de Slack."
+    },
+    "en": {
+      "tldr": "Incident agent on Slack: internal MVP to test capture and tickets before the final channel.",
+      "body": "### What we are shipping\n\nWe shipped the **first version** of the **incident agent** on **Slack**. This is an **internal testing MVP**: the team can open and track incidents by chatting with the bot in the channel where they already work, so we can validate data capture and output quality before we take the flow to tenants and partners.\n\n### Why Slack first\n\nSlack is our **controlled test surface** (fast feedback, thread as context). It does **not replace** the channel where these flows will eventually live with the external ecosystem; **WhatsApp integration** remains on the **roadmap**.\n\n### What this v0 includes\n\n- **Open and follow** incidents via conversation in Slack.\n- Output **wired to the ticket pipeline** (routing and status in sync).\n- Same **agent core** as the rest of the platform.\n\n### What we want to validate\n\nThat the conversation **does not lose detail** on the way from “something broke” to a ticket with useful fields, and that the flow survives real team usage before we expose it outside Slack."
+    }
+  }
+}

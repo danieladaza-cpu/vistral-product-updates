@@ -1,0 +1,137 @@
+@import "tailwindcss";
+@import "./prophero.css";
+
+@plugin "@tailwindcss/typography";
+
+:root {
+  --site-header-height: 4rem;
+}
+
+@theme inline {
+  --font-sans: var(--prophero-font-sans);
+  --font-mono: var(--prophero-font-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--prophero-bg);
+  color-scheme: dark;
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--prophero-bg);
+  color: var(--prophero-text-primary);
+  font-family: var(--prophero-font-sans);
+  line-height: 1.5;
+  letter-spacing: -0.5px;
+}
+
+main {
+  background: var(--prophero-bg);
+}
+
+/* Line clamp utilities */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Gradient text utility */
+.gradient-text {
+  background: var(--brand-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Pulsing dot animation */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.animate-pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+/* Tab panel fade-in */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease;
+}
+
+/* ============================================
+   Hero
+   ============================================ */
+.updates-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 64px 24px 32px;
+  text-align: center;
+  background: var(--prophero-bg);
+}
+
+.updates-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px;
+  border: 1px solid rgba(32, 80, 246, 0.3);
+  border-radius: var(--prophero-radius-full);
+  background: var(--brand-blue-soft);
+  color: var(--prophero-text-brand);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: -0.1px;
+}
+
+.updates-hero-badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--prophero-blue-400);
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+.updates-hero h1 {
+  max-width: 720px;
+  color: var(--prophero-text-primary);
+  font-size: clamp(32px, 6vw, 48px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+.updates-hero .subtitle {
+  max-width: 520px;
+  color: var(--prophero-text-muted);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.7px;
+}

@@ -1,0 +1,24 @@
+{
+  "id": "869cbmk0w",
+  "date": "2026-01-06",
+  "module": "AI Squad",
+  "author": "Ignacio De La Cuba",
+  "departments": {
+    "ops": [],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "https://drive.google.com/file/d/1wPQuF_4RZKFc49iXoZXigp9UXoQ9D7u6/view?usp=sharing",
+    "thumbnailUrl": "https://drive.google.com/file/d/1wPQuF_4RZKFc49iXoZXigp9UXoQ9D7u6/view?usp=sharing"
+  },
+  "content": {
+    "es": {
+      "tldr": "InvestMap centraliza el análisis de zonas para una inteligencia de supply precisa y eficiente.",
+      "body": "### Problema y Contexto\nEl análisis de zonas en el contexto operativo actual se realiza de manera esporádica e inconsistente. La carencia de criterios estandarizados y herramientas analíticas centralizadas ha provocado la fragmentación de los datos, pérdida de conocimientos valiosos y una dependencia excesiva en trabajo manual redundante. Esta situación afecta negativamente la fiabilidad de los procesos de toma de decisiones vinculados a la inteligencia de suministro y del mercado.\n\n### La Solución: InvestMap\nInvestMap presenta una plataforma centralizada y unificada que actúa como una única fuente de verdad para la inteligencia de suministro. Al consolidar fuentes de datos dispersas y aplicar criterios estandarizados para el análisis de zonas, InvestMap optimiza la gestión y mejora la integridad de la información empleada en decisiones estratégicas. Esta plataforma facilita la agregación, procesamiento y visualización coherente y consistente de los datos de suministro, reduciendo considerablemente la intervención manual y los errores humanos asociados.\n\n### Impacto Esperado\nLa implementación de InvestMap elimina la dependencia de múltiples plataformas externas utilizadas anteriormente para el análisis de zonas, reduciendo la complejidad de la integración y los costes operativos. Los ciclos de análisis se aceleran gracias a flujos de trabajo optimizados y mejor accesibilidad a la información. Además, la precisión se incrementa de forma significativa mediante la estandarización rigurosa y la centralización, permitiendo a los responsables tomar decisiones mejor fundamentadas con base en una inteligencia consolidada y fiable."
+    },
+    "en": {
+      "tldr": "InvestMap centralizes zone analysis for accurate and efficient supply intelligence.",
+      "body": "### Problem and Context\nZone analysis within the current operational framework is characterized by ad hoc methodologies and inconsistency. The absence of standardized criteria and centralized analytical tools has resulted in fragmented data sources, diminished insight extraction capabilities, and a reliance on redundant manual data processing. This fragmentation undermines the reliability of decision-making processes tied to supply chain and market intelligence.\n\n### The Solution: InvestMap\nInvestMap introduces a centralized, unified platform designed to serve as the single source of truth for supply intelligence. By consolidating disparate data streams and enforcing standardized criteria for zone analysis, InvestMap streamlines data management and enhances the integrity of the information used for strategic decisions. This platform facilitates the aggregation, processing, and visualization of supply data in a coherent and consistent manner, minimizing manual intervention and potential human error.\n\n### Expected Impact\nThe deployment of InvestMap eliminates dependency on multiple external platforms traditionally used for zone analysis, thereby reducing integration complexity and operational overhead. Analysis cycles are accelerated due to streamlined workflows and improved data accessibility. Furthermore, accuracy is significantly enhanced through rigorous standardization and centralization, enabling stakeholders to make better-informed decisions based on reliable, consolidated intelligence."
+    }
+  }
+}

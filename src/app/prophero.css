@@ -1,0 +1,277 @@
+/* ============================================
+   PropHero Design Tokens
+   Source: design-tokensLast version (Apr 2026)
+   Default: Dark mode — override with html[data-theme="light"]
+   ============================================ */
+
+:root {
+  /* --- Brand / SpaceBlue --- */
+  --brand-blue: #2050f6;
+  --brand-blue-hover: #1337e2;
+  --brand-blue-soft: rgba(32, 80, 246, 0.18);
+  --brand-gradient: linear-gradient(135deg, #8dbbff 0%, #cfe1ff 100%);
+
+  /* --- Semantic: Background --- */
+  --prophero-bg: #0f172a;            /* color.bg.page = slate.900 */
+  --prophero-surface: #1e293b;       /* color.bg.card = slate.800 */
+  --prophero-surface-hover: #334155; /* color.bg.elevated-alt = slate.700 */
+  --prophero-elevated: #475569;      /* color.bg.elevated = slate.600 */
+  --prophero-disabled: #020617;      /* color.bg.disabled = slate.950 */
+
+  /* --- Semantic: Foreground --- */
+  --prophero-text-primary: #ffffff;  /* color.fg.primary = white */
+  --prophero-text-secondary: #d4d4d8; /* color.fg.secondary = zinc.300 */
+  --prophero-text-muted: #a1a1aa;    /* color.fg.tertiary = zinc.400 */
+  --prophero-text-disabled: #737373; /* color.fg.disabled = neutral.500 */
+  --prophero-text-body: #d4d4d8;     /* alias for secondary */
+  --prophero-text-brand: #cfe1ff;    /* color.fg.brand = spaceblue.200 */
+  --prophero-text-brand-hover: #8dbbff; /* color.fg.brand-hover = spaceblue.300 */
+
+  /* --- Semantic: Border --- */
+  --prophero-border: #334155;        /* color.border.default = slate.700 */
+  --prophero-border-hover: #475569;  /* color.border.contrast = slate.600 */
+  --prophero-border-blue: #8dbbff;   /* color.border.brand = spaceblue.300 */
+  --prophero-border-elevated: #1e293b; /* color.border.elevated = slate.800 */
+  --prophero-border-focus: #d4d4d8;  /* color.border.focus = zinc.300 */
+
+  /* --- Semantic: Action (buttons) --- */
+  --prophero-action-primary-bg: #cfe1ff;  /* spaceblue.200 */
+  --prophero-action-primary-fg: #182c90;  /* spaceblue.900 */
+  --prophero-action-secondary-bg: #475569; /* slate.600 */
+  --prophero-action-secondary-hover: #334155; /* slate.700 */
+
+  /* --- SpaceBlue scale --- */
+  --prophero-blue-50: #eef4ff;
+  --prophero-blue-100: #d9e7ff;
+  --prophero-blue-200: #cfe1ff;
+  --prophero-blue-300: #8dbbff;
+  --prophero-blue-400: #5895ff;
+  --prophero-blue-500: #316eff;
+  --prophero-blue-600: #2050f6;
+  --prophero-blue-700: #1337e2;
+  --prophero-blue-800: #162eb7;
+  --prophero-blue-900: #182c90;
+  --prophero-blue-950: #141d57;
+
+  /* --- Zinc scale (text / fg) --- */
+  --prophero-gray-50: #fafafa;
+  --prophero-gray-100: #f4f4f5;
+  --prophero-gray-200: #e4e4e7;
+  --prophero-gray-300: #d4d4d8;
+  --prophero-gray-400: #a1a1aa;
+  --prophero-gray-500: #71717a;
+  --prophero-gray-600: #52525b;
+  --prophero-gray-700: #3f3f46;
+  --prophero-gray-800: #27272a;
+  --prophero-gray-900: #18181b;
+
+  /* --- Slate scale (surfaces / borders) --- */
+  --prophero-slate-600: #475569;
+  --prophero-slate-700: #334155;
+  --prophero-slate-800: #1e293b;
+  --prophero-slate-900: #0f172a;
+  --prophero-slate-950: #020617;
+
+  /* --- Status colors --- */
+  --prophero-green-400: #4ade80;
+  --prophero-green-800: #166534;
+  --prophero-green-950: #052e16;
+  --prophero-red-400: #f87171;
+  --prophero-red-800: #991b1b;
+  --prophero-red-950: #450a0a;
+  --prophero-orange-400: #fb923c;
+  --prophero-orange-800: #9a3412;
+  --prophero-orange-950: #431407;
+
+  /* --- Colors: Purple (ops badge) --- */
+  --prophero-purple-50: rgba(160, 100, 255, 0.06);
+  --prophero-purple-100: rgba(160, 100, 255, 0.12);
+  --prophero-purple-200: rgba(160, 100, 255, 0.25);
+  --prophero-purple-700: #c9a0ff;
+
+  /* --- Colors: Green (rev badge) --- */
+  --prophero-green-50: rgba(40, 200, 64, 0.06);
+  --prophero-green-100: rgba(40, 200, 64, 0.12);
+  --prophero-green-200: rgba(40, 200, 64, 0.25);
+  --prophero-green-700: #70e080;
+
+  /* --- Typography --- */
+  --prophero-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --prophero-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* --- Radius (from primitives) --- */
+  --prophero-radius-sm: 4px;   /* radius.1 */
+  --prophero-radius-md: 8px;   /* radius.2 — input */
+  --prophero-radius-lg: 12px;  /* radius.3 */
+  --prophero-radius-xl: 16px;  /* radius.4 */
+  --prophero-radius-2xl: 24px; /* radius.6 — card */
+  --prophero-radius-full: 9999px; /* button */
+
+
+  
+  /* --- Layout (from primitives.layout) --- */
+  --prophero-margin-xs: 16px;
+  --prophero-margin-sm: 32px;
+  --prophero-margin-md: 40px;
+  --prophero-margin-lg: 80px;
+  --prophero-margin-xl: 100px;
+  --prophero-margin-xxl: 112px;
+
+  /* --- Gutters (from grid.styles) --- */
+  --prophero-gutter-xs: 12px;
+  --prophero-gutter-sm: 12px;
+  --prophero-gutter-md: 16px;
+  --prophero-gutter-lg: 28px;
+  --prophero-gutter-xl: 32px;
+  --prophero-gutter-xxl: 32px;
+
+  /* --- Shadows (dark-adapted) --- */
+  --prophero-shadow-sm: 0 0 16px 0 rgba(0, 0, 0, 0.1);
+  --prophero-shadow-md: 0 0 16px 0 rgba(0, 0, 0, 0.16);
+  --prophero-shadow-lg: 0 0 24px 0 rgba(0, 0, 0, 0.2);
+
+  /* --- Z-index --- */
+  --prophero-z-header: 100;
+  --prophero-z-tabs: 50;
+  --prophero-z-modal: 200;
+  --prophero-z-toast: 300;
+
+  /* --- Logo filter (dark mode: invert to white) --- */
+  --prophero-logo-filter: brightness(0) invert(1);
+}
+
+/* ============================================
+   Light Mode Tokens
+   Source: 2. Semantic.Light.tokens.json + 1. Primitives.Light.tokens.json
+   ============================================ */
+
+html[data-theme="light"] {
+  /* --- Brand / SpaceBlue (stays same, adjusted for light bg) --- */
+  --brand-blue: #2050f6;
+  --brand-blue-hover: #1337e2;
+  --brand-blue-soft: rgba(32, 80, 246, 0.10);
+  --brand-gradient: linear-gradient(135deg, #2050f6 0%, #5895ff 100%);
+
+  /* --- Semantic: Background --- */
+  --prophero-bg: #f6f6f6;            /* color.bg.page = black.50 */
+  --prophero-surface: #ffffff;        /* color.bg.card = base.white */
+  --prophero-surface-hover: #fafafa;  /* color.bg.elevated-alt = zinc.50 */
+  --prophero-elevated: #d4d4d8;       /* color.bg.elevated = zinc.300 */
+  --prophero-disabled: #f5f5f5;       /* color.bg.disabled = neutral.100 */
+
+  /* --- Semantic: Foreground --- */
+  --prophero-text-primary: #212121;     /* color.fg.primary = black.950 */
+  --prophero-text-secondary: #52525b;  /* color.fg.secondary → zinc.600 for light bg contrast */
+  --prophero-text-muted: #71717a;      /* color.fg.tertiary → zinc.500 for light bg contrast */
+  --prophero-text-disabled: #a3a3a3;   /* color.fg.disabled = neutral.400 */
+  --prophero-text-body: #52525b;       /* alias for secondary */
+  --prophero-text-brand: #2050f6;      /* color.fg.brand = spaceblue.600 */
+  --prophero-text-brand-hover: #1337e2; /* color.fg.brand-hover = spaceblue.700 */
+
+  /* --- Semantic: Border --- */
+  --prophero-border: #d4d4d8;          /* color.border.default = zinc.300 */
+  --prophero-border-hover: #e4e4e7;    /* color.border.elevated = zinc.200 */
+  --prophero-border-blue: #2050f6;     /* color.border.brand = spaceblue.600 */
+  --prophero-border-elevated: #e4e4e7; /* color.border.elevated = zinc.200 */
+  --prophero-border-focus: #71717a;    /* color.border.focus = zinc.500 */
+
+  /* --- Semantic: Action (buttons) --- */
+  --prophero-action-primary-bg: #2050f6;     /* spaceblue.600 */
+  --prophero-action-primary-fg: #ffffff;     /* white */
+  --prophero-action-secondary-bg: #d9e7ff;   /* spaceblue.100 */
+  --prophero-action-secondary-hover: #eef4ff; /* spaceblue.50 */
+
+  /* --- SpaceBlue scale — same primitives, different semantic usage --- */
+  --prophero-blue-200: #cfe1ff;
+  --prophero-blue-300: #8dbbff;
+  --prophero-blue-400: #5895ff;
+
+  /* --- Status colors (adjusted for light bg) --- */
+  --prophero-green-400: #15803d;   /* color.fg.success = green.700 */
+  --prophero-green-800: #166534;
+  --prophero-green-950: #052e16;
+  --prophero-red-400: #b91c1c;     /* color.fg.error = red.700 */
+  --prophero-red-800: #991b1b;
+  --prophero-red-950: #450a0a;
+  --prophero-orange-400: #c2410c;  /* color.fg.warning = orange.700 */
+  --prophero-orange-800: #9a3412;
+  --prophero-orange-950: #431407;
+
+  /* --- Shadows (light-adapted) --- */
+  --prophero-shadow-sm: 0 0 16px 0 rgba(0, 0, 0, 0.06);
+  --prophero-shadow-md: 0 0 16px 0 rgba(0, 0, 0, 0.10);
+  --prophero-shadow-lg: 0 0 24px 0 rgba(0, 0, 0, 0.14);
+
+  /* --- Logo filter (light mode: keep dark/black) --- */
+  --prophero-logo-filter: brightness(0);
+}
+
+/* ============================================
+   Grid Utilities
+   ============================================ */
+
+.container-margin {
+  padding-left: var(--prophero-margin-xs);
+  padding-right: var(--prophero-margin-xs);
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1920px;
+}
+
+@media (min-width: 577px) {
+  .container-margin {
+    padding-left: var(--prophero-margin-sm);
+    padding-right: var(--prophero-margin-sm);
+  }
+}
+
+@media (min-width: 769px) {
+  .container-margin {
+    padding-left: var(--prophero-margin-md);
+    padding-right: var(--prophero-margin-md);
+  }
+}
+
+@media (min-width: 993px) {
+  .container-margin {
+    padding-left: var(--prophero-margin-lg);
+    padding-right: var(--prophero-margin-lg);
+  }
+}
+
+@media (min-width: 1201px) {
+  .container-margin {
+    padding-left: var(--prophero-margin-xl);
+    padding-right: var(--prophero-margin-xl);
+  }
+}
+
+@media (min-width: 1401px) {
+  .container-margin {
+    padding-left: var(--prophero-margin-xxl);
+    padding-right: var(--prophero-margin-xxl);
+  }
+}
+
+.gutter {
+  gap: var(--prophero-gutter-xs);
+}
+
+@media (min-width: 769px) {
+  .gutter {
+    gap: var(--prophero-gutter-md);
+  }
+}
+
+@media (min-width: 993px) {
+  .gutter {
+    gap: var(--prophero-gutter-lg);
+  }
+}
+
+@media (min-width: 1201px) {
+  .gutter {
+    gap: var(--prophero-gutter-xl);
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "869d2fq7e",
+  "date": "2026-04-27",
+  "author": "Ignacio De La Cuba",
+  "module": "AI Agents",
+  "departments": {
+    "ops": [],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "",
+    "thumbnailUrl": ""
+  },
+  "moreInfoUrl": "",
+  "content": {
+    "es": {
+      "tldr": "Agente People & Culture: de PoC en n8n a producción en nuestra arquitectura en < 1 día",
+      "body": "### Agente People & Culture: de PoC a producción\n\n### Qué estamos lanzando\n\n**Agente de onboarding** para People & Culture: responde sobre cultura y valores, procesos internos (herramientas, setup, primeros pasos) y FAQs para quien entra, con menos ida y vuelta manual.\n\n### Qué incluye este cambio\n\n- **PoC en n8n → producción en el core** de agentes (infra liderada por Joel), alineado con el resto de la plataforma.\n- **Mejor rendimiento** y consultas más complejas que el PoC original.\n- **Operación a nivel productivo:** seguridad, escalado e integración con el stack que ya usamos.\n- **Velocidad de entrega:** de la conversación a producción en días (en este caso, viernes → lunes).\n\n### Por qué importa\n\n- **Dentro del ecosistema:** al integrarlo en nuestro stack ganamos **seguridad**, **escalado** y **rendimiento** que el PoC aislado no cubría.\n- **Salto de calidad:** el agente responde **preguntas que antes no resolvía**; el salto es real frente al PoC.\n- **Base sólida = velocidad con calidad:** tener un **core de agentes robusto** permite convertir **quick wins** en algo **listo para producción** y seguir **desplegando muy rápido**.\n\n### Próximos pasos\n\n**P&C** lo prueba en piloto; cuando cerremos la validación, lo abrimos al resto del equipo."
+    },
+    "en": {
+      "tldr": "People & Culture Agent: from n8n PoC to production architecture in < 1 day",
+      "body": "### People & Culture Agent: From PoC to Production\n\n### What we're shipping\n\n**Onboarding agent** for People & Culture: answers on culture and values, internal processes (tools, setup, first steps), and FAQs for new joiners, with less manual back-and-forth.\n\n### What's in this release\n\n- **n8n PoC → production on the shared agent core** (infra led by Joel), consistent with the rest of the platform.\n- **Better performance** and more complex questions than the original PoC.\n- **Production-ready operation:** security, scale, and integration with our existing stack.\n- **Delivery speed:** from conversation to production within days (this round: Friday → Monday).\n\n### Why it matters\n\n- **Ecosystem integration:** moving it into our stack gave us **security**, **scalability**, and **performance** the standalone PoC could not.\n- **Real quality jump:** the agent now answers **questions it could not handle before**.\n- **Solid foundation, fast shipping:** a robust agent core lets us turn **quick wins** into **production-grade** work and still **deploy very fast**.\n\n### Next steps\n\n**People & Culture** runs the pilot; after we validate, we open it to the wider team."
+    }
+  }
+}

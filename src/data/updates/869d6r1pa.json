@@ -1,0 +1,24 @@
+{
+  "id": "869d6r1pa",
+  "date": "2025-12-25",
+  "module": "AI Squad",
+  "author": "Ignacio De La Cuba",
+  "departments": {
+    "ops": [],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "",
+    "thumbnailUrl": "/updates/869d6r1pa.png"
+  },
+  "content": {
+    "es": {
+      "tldr": "InvestMap genera informes de zona listos para compartir con un solo clic.",
+      "body": "### Contexto y Problema\n\nLa elaboración de informes de zona era un proceso manual y costoso: el equipo extraía datos de varias fuentes, los pegaba en plantillas de Slides o Excel y maquetaba cada entregable a mano. Esto generaba tiempos de respuesta largos, formatos inconsistentes entre analistas y un riesgo alto de que los datos quedaran desactualizados respecto a la fuente real en InvestMap.\n\n### La Solución: Generación de Informes en InvestMap\n\nIncorporamos la **generación automática de informes** directamente desde InvestMap, alimentada por los datos centralizados de la plataforma.\n\n- **Informe en un clic:** desde la ficha de zona se genera un informe completo con análisis de oferta, precios, comparables y conclusiones de inversión.\n- **Formato estandarizado:** todos los informes siguen una plantilla branded de PropHero, lo que asegura consistencia visual y narrativa entre zonas y entre analistas.\n- **Datos siempre frescos:** el informe se construye sobre la última versión de los datos de InvestMap, eliminando el riesgo de cifras desactualizadas o copiadas a mano.\n- **Listos para compartir:** los informes son exportables y compartibles con stakeholders internos y externos sin necesidad de retoques manuales.\n\n### Impacto Esperado\n\n- **Time-to-deliverable más corto:** lo que antes llevaba horas de maquetación pasa a ser cuestión de segundos.\n- **Consistencia en la narrativa de inversión:** todas las zonas se presentan bajo el mismo marco analítico y visual.\n- **Menos errores manuales:** al eliminar el copy/paste entre herramientas, se reduce el riesgo de inconsistencias en los datos presentados.\n- **Capacidad de análisis multiplicada:** el equipo dedica el tiempo a interpretar y decidir, no a producir el documento."
+    },
+    "en": {
+      "tldr": "InvestMap now generates share-ready zone reports in one click.",
+      "body": "### Context and Problem\n\nProducing zone reports used to be a slow, manual job: the team pulled data from several sources, pasted it into Slides or Excel templates, and laid out every deliverable by hand. This led to long turnaround times, inconsistent formats across analysts, and a high risk that the figures shipped to stakeholders were already out of sync with the real source in InvestMap.\n\n### The Solution: Report Generation in InvestMap\n\nWe added **automated report generation** directly inside InvestMap, fed by the platform's centralized data layer.\n\n- **One-click report:** from the zone page, the user generates a full report with supply analysis, pricing, comparables and investment takeaways.\n- **Standardized format:** every report follows a PropHero-branded template, ensuring visual and narrative consistency across zones and analysts.\n- **Always-fresh data:** the report is built on the latest InvestMap data, removing the risk of stale or hand-copied figures.\n- **Ready to share:** reports are exportable and shareable with internal and external stakeholders without further manual tweaking.\n\n### Expected Impact\n\n- **Shorter time-to-deliverable:** what used to take hours of formatting now takes seconds.\n- **Consistent investment narrative:** every zone is presented under the same analytical and visual framework.\n- **Fewer manual errors:** removing copy/paste between tools reduces the risk of inconsistent numbers reaching stakeholders.\n- **More analytical capacity:** the team spends its time interpreting and deciding, not producing the document."
+    }
+  }
+}

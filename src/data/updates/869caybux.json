@@ -1,0 +1,29 @@
+{
+  "id": "869caybux",
+  "date": "2026-03-03",
+  "module": "CX",
+  "author": "Macarena Cabrales",
+  "departments": {
+    "ops": [
+      "Property Coach"
+    ],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "https://drive.google.com/file/d/1I9r10fSfujYfC9MjztjI-IItGLHt8PNy/view?usp=sharing",
+    "thumbnailUrl": "https://drive.google.com/file/d/1I9r10fSfujYfC9MjztjI-IItGLHt8PNy/view?usp=sharing"
+  },
+  "content": {
+    "es": {
+      "tldr": "Automatización de Asignación de Property Coach",
+      "body": "### 🎯Contexto y Problema\nDespués de que se pagaba la Engagement Fee, la asignación del Property Coach se realizaba de forma manual.\n\nEsto generaba:\n\n- Retrasos en un momento crítico para el cliente\n \n- Dependencia operativa de la coordinación manual entre Property Coaches\n\n- Definición inconsistente de la responsabilidad (ownership)\n\n- Fricción al inicio del onboarding\n\n- No existía una asignación automática cuando un deal avanzaba de etapa\n\n### 🛠️La Solución (Cómo funciona)\n\nLa asignación automática de Property Coach en HubSpot ya está completamente operativa.\n\nCuando un deal pasa a:\n\n- Qualified to Buy\n- \n- Committed\n- \n- Closed Won\n\nY el cliente ha completado el KYC, el sistema asigna automáticamente un Coach según una lógica de asignación predefinida.\n\nSi se debe priorizar a un Coach específico:\n\n✅ Cross Team Collaboration = Yes\n\n👤 Closing Support Coach = [Nombre del Coach]\n\nSi no se especifica, el sistema asigna el Coach según la regla general de distribución.\n\n**Un solo trigger. Ownership inmediato. Sin traspasos manuales.**\n\n\n### 🚀 Impacto Esperado\n\n- **Eficiencia Operativa** → Eliminación de la asignación manual de Coaches y de los seguimientos asociados.\n- \n- I**nicio de Onboarding más rápido** → Ownership inmediato una vez se cumplen las condiciones.\n- \n- **Consistencia en la ejecución** → Lógica de asignación estructurada y transparente.\n\n\n\n\n\n"
+    },
+    "en": {
+      "tldr": "Property Coach Assignment Automation",
+      "body": "### 🎯Context & Problem\nAfter the Engagement Fee was paid, Property Coach assignment was manual.\nThis created:\nDelays at a critical client moment\nOperational dependency on manual coordination between Property Coaches\nInconsistent ownership definition\nFriction at the start of onboarding\nThere was no system-triggered assignment when a deal progressed.\n\n### 🛠️The Solution (How it works)\n\nAutomatic Property Coach assignment in HubSpot is now fully operational.\nWhen a deal moves to:\n\n- Qualified to Buy\n- Committed\n- Closed Won\n\nAnd the client has completed KYC, the system automatically assigns a Coach based on predefined allocation logic.\nIf a specific Coach should be prioritized:\n\n✅ Cross Team Collaboration = Yes\n\n👤 Closing Support Coach = [Coach Name]\n\nIf not specified, the system assigns according to the general allocation rule.\n**One trigger. Immediate ownership. No manual handoffs**\n\n### 🚀Expected Impact\n\n**Operational Efficiency** → Elimination of manual Coach allocation and follow-ups.\n\n**Faster Onboarding Start**→ Immediate ownership once conditions are met.\n\n**Execution Consistency** → Structured and transparent assignment logic."
+    }
+  },
+  "attachments": [
+    "https://eqfmyldm9kpf7jzo.public.blob.vercel-storage.com/attachments/1773072101542-image%20%284%29.png"
+  ]
+}

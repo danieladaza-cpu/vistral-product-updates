@@ -1,0 +1,25 @@
+{
+  "id": "869d2wx3t",
+  "date": "2026-04-28",
+  "author": "Ignacio De La Cuba",
+  "module": "AI Squad",
+  "departments": {
+    "ops": [],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "",
+    "thumbnailUrl": "https://drive.google.com/file/d/1PO_Mkr6IVdQ-UNshC3JJ6mFaECjuc5EJ/view?usp=drive_link"
+  },
+  "moreInfoUrl": "",
+  "content": {
+    "es": {
+      "tldr": "Sección de explicación de predicción mejorada con visualización más clara de la importancia de variables.",
+      "body": "### Sección Mejorada de Explicación de Predicciones\n\nLa sección dedicada a la explicación de las predicciones ha sido mejorada de manera considerable para ofrecer una interpretación más precisa y accesible de los resultados generados por el modelo. Anteriormente, los usuarios recibían extensos bloques de texto describiendo la influencia de diferentes variables, lo que dificultaba identificar rápidamente los factores clave que impactaban la predicción.\n\n**Mejoras principales:**\n\n- **Visualización clara de la importancia de cada variable:** En lugar de textos extensos, ahora se resaltan las contribuciones individuales de cada variable mediante formatos estructurados y fácilmente interpretables. Esto puede incluir listas ordenadas, puntos destacados o elementos gráficos que cuantifican y jerarquizan el impacto de las variables.\n\n- **Análisis enfocado:** Al resumir la explicación y poner énfasis en las variables más influyentes, los usuarios pueden detectar rápidamente los principales impulsores detrás de una predicción específica, facilitando así una mejor toma de decisiones y aumentando la transparencia del modelo.\n\n- **Fundamento técnico:** Esta mejora soporta técnicas de interpretabilidad como valores SHAP (SHapley Additive exPlanations) u otros métodos de puntuación de importancia, proporcionando una base cuantitativa rigurosa para las explicaciones presentadas.\n\n- **Mejora en la experiencia de usuario:** La simplificación de los contenidos explicativos reduce la carga cognitiva tanto para perfiles técnicos como no técnicos, aumentando la accesibilidad y fomentando la confianza en los análisis predictivos.\n\n**Impacto en el negocio:**\n\nContar con explicaciones más claras y precisas permite a los interesados actuar con mayor seguridad sobre los insights generados por el modelo, acelerando la adopción de soluciones predictivas en distintos ámbitos. Esto contribuye en última instancia a mejorar la eficiencia operativa y a facilitar la planificación estratégica basada en datos interpretables y fiables."
+    },
+    "en": {
+      "tldr": "Enhanced prediction explanation section with clearer variable importance visualization.",
+      "body": "### Improved Prediction Explanation Section\n\nThe prediction explanation section has been significantly enhanced to deliver a more precise and user-friendly interpretation of model outputs. Previously, users were presented with extensive paragraphs of text attempting to describe the influence of various variables on the prediction. This approach often obscured the most critical insights, making it difficult to quickly grasp which factors had the greatest effect.\n\n**Key Improvements:**\n\n- **Clear Visualization of Variable Importance:** Instead of verbose textual descriptions, the section now highlights the contribution of each variable using structured, easily digestible formats. This can include ranked lists, bullet points, or graphical elements that quantify and prioritize variable impact.\n\n- **Focused Analysis:** By distilling the explanation to emphasize the most influential variables, users can rapidly identify the primary drivers behind a given prediction. This facilitates better decision making and model transparency.\n\n- **Technical Rationale:** This redesign supports interpretability techniques such as SHAP (SHapley Additive exPlanations) values or other importance scoring methods, thereby providing rigorous quantitative backing for the explanations.\n\n- **User Experience Enhancement:** Streamlining the explanation content reduces cognitive load for technical and non-technical stakeholders alike, improving accessibility and fostering trust in predictive analytics.\n\n**Business Impact:**\n\nWith clearer and more precise explanations, stakeholders can more confidently act upon model insights, accelerating adoption of predictive solutions across various applications. This ultimately supports improved operational efficiencies and strategic planning grounded in reliable, interpretable data outputs."
+    }
+  }
+}

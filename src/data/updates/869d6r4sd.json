@@ -1,0 +1,24 @@
+{
+  "id": "869d6r4sd",
+  "date": "2026-04-17",
+  "module": "AI Squad",
+  "author": "Ignacio De La Cuba",
+  "departments": {
+    "ops": [],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "",
+    "thumbnailUrl": "/updates/869d6r4sd.png"
+  },
+  "content": {
+    "es": {
+      "tldr": "Nueva vista de Base de Datos en InvestMap: acceso directo al dato granular con filtros y exportación.",
+      "body": "### Contexto y Problema\n\nLos perfiles más analíticos del equipo necesitaban acceder al dato granular que hay detrás de cada métrica de zona: listings de oferta, comparables, transacciones y registros que alimentan los KPIs. Hasta ahora, ese acceso pasaba por solicitar exports al equipo de datos o navegar entre vistas que no estaban pensadas para análisis ad-hoc, lo que generaba dependencias y ralentizaba los análisis profundos.\n\n### La Solución: Vista de Base de Datos en InvestMap\n\nIncorporamos una **vista de base de datos** dentro de InvestMap que expone los registros que alimentan la plataforma con una experiencia tipo tabla.\n\n- **Acceso al dato granular:** el usuario puede consultar directamente los registros (oferta, comparables, transacciones) que están detrás de cada métrica agregada.\n- **Filtros y orden:** filtros por zona, tipología, rangos de precio, m² y fecha, junto con ordenación por columnas para encontrar lo relevante en segundos.\n- **Exportación nativa:** los resultados se pueden exportar para análisis externo cuando sea necesario, sin pasar por el equipo de datos.\n- **Misma fuente de verdad:** la vista se construye sobre los mismos datos centralizados que el resto de InvestMap, garantizando que lo que se ve en la tabla coincide con lo que se ve en las vistas de zona, comparador e informes.\n\n### Impacto Esperado\n\n- **Self-service para perfiles analíticos:** los analistas dejan de depender de exports puntuales y pueden iterar sus análisis directamente sobre la plataforma.\n- **Menos carga sobre el equipo de datos:** las consultas habituales se resuelven dentro de InvestMap, liberando capacidad para problemas más complejos.\n- **Trazabilidad y confianza:** ver el dato detrás de la métrica refuerza la confianza en los KPIs presentados a inversión y dirección.\n- **Base para nuevas capacidades:** la vista de base de datos es la fundación sobre la que construiremos vistas avanzadas (segmentaciones, alertas, scoring) en próximas iteraciones."
+    },
+    "en": {
+      "tldr": "New Database View in InvestMap: direct access to granular records with filters and export.",
+      "body": "### Context and Problem\n\nThe more analytical profiles in the team needed access to the granular data behind each zone metric: supply listings, comparables, transactions and the records that feed the KPIs. Until now, that access required asking the data team for exports or navigating views not designed for ad-hoc analysis, which created dependencies and slowed down deep-dive analyses.\n\n### The Solution: Database View in InvestMap\n\nWe added a **database view** inside InvestMap that exposes the underlying records powering the platform through a table-style experience.\n\n- **Granular data access:** the user can directly query the records (supply, comparables, transactions) that sit behind each aggregated metric.\n- **Filters and sorting:** filters by zone, typology, price ranges, m² and date, along with column-level sorting to surface what matters in seconds.\n- **Native export:** results can be exported for external analysis when needed, without going through the data team.\n- **Same source of truth:** the view is built on the same centralized data as the rest of InvestMap, guaranteeing that what you see in the table matches the zone views, comparator and reports.\n\n### Expected Impact\n\n- **Self-service for analytical profiles:** analysts stop depending on one-off exports and can iterate directly on the platform.\n- **Less load on the data team:** routine queries are solved inside InvestMap, freeing capacity for more complex problems.\n- **Traceability and trust:** seeing the data behind the metric reinforces confidence in the KPIs shared with investment and leadership.\n- **Foundation for new capabilities:** the database view is the foundation on top of which we will build advanced views (segmentations, alerts, scoring) in upcoming iterations."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "869d1slck",
+  "date": "2026-04-23",
+  "module": "AI Agents",
+  "author": "Ignacio De La Cuba",
+  "departments": {
+    "ops": [],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "",
+    "thumbnailUrl": "/updates/869d1slck.png"
+  },
+  "content": {
+    "es": {
+      "tldr": "Qualibot (Rental Qualifier) ya se puede probar en Slack: MVP interno, no el canal final.",
+      "body": "### Qué estamos anunciando\n\nHemos añadido **Slack como canal** para la **primera versión** del **Rental Qualifier (Qualibot)**. El objetivo de este release es **testear** el flujo con el equipo (tono, preguntas, handoff al partner) sin exponer aún la experiencia al canal donde vivirá el producto a escala.\n\n### Por qué Slack y no “el producto acabado”\n\nSlack es **canal de prueba interna**: iteramos rápido, recogemos feedback y ajustamos el agente donde el equipo ya trabaja. **No es el destino final** del flujo con inquilinos; ese canal sigue siendo **WhatsApp**, que está en el **roadmap** como siguiente paso.\n\n### Qué incluye esta v0\n\n- Invocación por **mención o DM** en Slack.\n- El agente respeta el **hilo** como contexto de la conversación.\n- Mismo **core de agentes** que el resto de la plataforma (mejoras de modelo y herramientas se heredan).\n\n### Qué esperamos validar\n\nQue el guion de cualificación y el **paso al partner** funcionen bien en condiciones controladas, para reducir riesgo cuando abramos el mismo flujo en el canal móvil."
+    },
+    "en": {
+      "tldr": "Qualibot (Rental Qualifier) is now testable on Slack: an internal MVP, not the final channel.",
+      "body": "### What we are shipping\n\nWe added **Slack as a channel** for the **first version** of the **Rental Qualifier (Qualibot)**. This release is about **testing** the flow with the team (tone, questions, partner handoff) before we expose the experience on the channel where it will run at scale.\n\n### Why Slack first\n\nSlack is an **internal testing surface**: we can iterate quickly, collect feedback, and tune the agent where the team already works. It is **not the end-state channel** for tenant conversations; that remains **WhatsApp**, which is on the **roadmap** as the next step.\n\n### What this v0 includes\n\n- Invocation via **mention or DM** in Slack.\n- **Thread-aware** context for the conversation.\n- Same **agent core** as the rest of the platform (model and tooling improvements carry over).\n\n### What we want to validate\n\nThat the qualification script and **partner handoff** feel right in a controlled setting, so we lower risk when we open the same flow on the mobile channel."
+    }
+  }
+}

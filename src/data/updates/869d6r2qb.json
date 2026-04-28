@@ -1,0 +1,24 @@
+{
+  "id": "869d6r2qb",
+  "date": "2025-12-05",
+  "module": "AI Squad",
+  "author": "Ignacio De La Cuba",
+  "departments": {
+    "ops": [],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "",
+    "thumbnailUrl": "/updates/869d6r2qb.png"
+  },
+  "content": {
+    "es": {
+      "tldr": "Comparador de municipios en InvestMap: KPIs lado a lado para decidir dónde desplegar capital.",
+      "body": "### Contexto y Problema\n\nComparar municipios para tomar decisiones de inversión requería abrir múltiples vistas, cruzar tablas en Excel y reconciliar datos provenientes de fuentes distintas. El proceso era lento, propenso a errores y dificultaba defender una tesis de inversión con argumentos cuantitativos sólidos cuando había que elegir entre varias plazas.\n\n### La Solución: Comparador de Municipios\n\nLanzamos una **vista de comparación de municipios** dentro de InvestMap que permite poner varias plazas lado a lado bajo el mismo marco analítico.\n\n- **KPIs lado a lado:** precios de venta y alquiler, rentabilidad bruta, oferta disponible, dinámica de demanda y otras métricas clave en una sola pantalla.\n- **Mismo criterio para todos los municipios:** los datos se calculan con la metodología estandarizada de InvestMap, eliminando inconsistencias entre fuentes.\n- **Selección flexible:** el usuario puede añadir, quitar y reordenar municipios para construir el set de comparación que necesita en cada análisis.\n- **De la comparación al detalle:** desde el comparador se accede directamente a la ficha completa de cada municipio para profundizar sin perder el contexto.\n\n### Impacto Esperado\n\n- **Decisiones más rápidas:** el equipo de inversión deja de construir comparativas manuales y obtiene la lectura comparada en segundos.\n- **Tesis de inversión defendible:** todas las plazas se evalúan bajo el mismo criterio, lo que da solidez cuantitativa a la priorización.\n- **Mejor asignación de capital:** identificar rápidamente la plaza con mejor ratio riesgo/retorno permite enfocar el esfuerzo donde más impacto tiene.\n- **Base para futuros rankings:** el comparador es el primer paso hacia rankings y scoring automatizados de municipios dentro de InvestMap."
+    },
+    "en": {
+      "tldr": "Municipality comparator in InvestMap: side-by-side KPIs to decide where to deploy capital.",
+      "body": "### Context and Problem\n\nComparing municipalities to make investment decisions meant opening multiple views, cross-referencing tables in Excel and reconciling data from different sources. The process was slow, error-prone and made it harder to defend an investment thesis with solid quantitative arguments when choosing between several markets.\n\n### The Solution: Municipality Comparator\n\nWe launched a **municipality comparison view** inside InvestMap that puts several markets side by side under the same analytical framework.\n\n- **KPIs side by side:** sale and rental prices, gross yield, available supply, demand dynamics and other key metrics on a single screen.\n- **Same criteria for every municipality:** data is computed using InvestMap's standardized methodology, removing inconsistencies across sources.\n- **Flexible selection:** users can add, remove and reorder municipalities to build the comparison set they need for each analysis.\n- **From compare to detail:** from the comparator the user can jump straight into each municipality's full profile to dive deeper without losing context.\n\n### Expected Impact\n\n- **Faster decisions:** the investment team stops building manual comparisons and gets the comparative read in seconds.\n- **Defensible investment thesis:** every market is evaluated under the same criteria, giving quantitative strength to prioritization.\n- **Better capital allocation:** quickly identifying the market with the best risk/return ratio focuses effort where it has the most impact.\n- **Foundation for future rankings:** the comparator is the first step toward automated rankings and scoring of municipalities inside InvestMap."
+    }
+  }
+}

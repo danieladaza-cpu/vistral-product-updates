@@ -1,0 +1,28 @@
+{
+  "id": "869cbkwh4",
+  "date": "2026-03-04",
+  "author": "DANIELA DAZA CASTRO",
+  "module": "Vistral lab",
+  "departments": {
+    "ops": [
+      "Renovations",
+      "Supply Units"
+    ],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "https://drive.google.com/file/d/18LECQACesuNt6-dopNzK4O7KipIfWaHn/view?usp=sharing",
+    "thumbnailUrl": "https://drive.google.com/file/d/1XMYY-prk6Bi9NseVoChhHWyPdI2NpBFJ/view?usp=sharing"
+  },
+  "moreInfoUrl": "",
+  "content": {
+    "es": {
+      "tldr": "Comunicación automatizada y centralizada para optimizar la interacción con socios de suministro.",
+      "body": "### Contexto y Problema\n\nEl proceso actual de comunicación entre las unidades de suministro y sus socios presenta una fragmentación significativa debido al uso de múltiples canales, principalmente correo electrónico y WhatsApp. Esta situación genera conversaciones dispersas, escasa trazabilidad y falta de visibilidad centralizada en las solicitudes de aclaración. Como consecuencia, la resolución de información faltante o incorrecta se torna lenta, ineficiente y provoca retrasos operativos.\n\n### La Solución (Cómo funciona)\n\nPara superar estos obstáculos, se ha implementado un flujo de comunicación automatizado integrado directamente en la aplicación de Unidades de Suministro. Este flujo envía correos electrónicos estructurados y dirigidos a los socios cuando se requieren correcciones o información adicional. Los aspectos clave de esta solución son:\n\n- Disparo automático de correos cada vez que se necesita una aclaración o corrección de datos.\n- Descripciones claras y precisas que identifican la información faltante o incorrecta.\n- Enlaces directos incluidos en el correo que guían al socio hacia la sección exacta en la plataforma que necesita atención o acción.\n\nEste enfoque estructurado centraliza la comunicación y orienta a los socios para que respondan de manera precisa y ágil, eliminando la dispersión de mensajes y mejorando la responsabilidad.\n\n### Impacto Esperado\n\nAl sistematizar la comunicación con los socios mediante correos electrónicos automatizados y centralizados, el ciclo de aclaraciones se vuelve más rápido y transparente. Los beneficios anticipados para los Analistas de Suministro y la operación en general incluyen:\n\n- Reducción significativa del tiempo necesario para alcanzar la preparación de la unidad, al abordar rápidamente las deficiencias de información.\n- Resolución acelerada de datos faltantes o incorrectos mediante indicaciones claras y accionables.\n- Disminución en la necesidad de seguimientos manuales, liberando recursos operativos para otras tareas críticas.\n\nEsta mejora técnica promueve un proceso de suministro más eficiente, optimizando la colaboración con los socios y aumentando el rendimiento operativo."
+    },
+    "en": {
+      "tldr": "Centralized automated email communication to streamline supply partner interaction.",
+      "body": "### Context & Problem\n\nThe current communication process between supply units and their partners suffers from fragmentation due to the reliance on multiple channels, primarily email and WhatsApp. This leads to scattered conversations, lack of traceability, and absence of centralized visibility when requesting clarifications. Consequently, the process of resolving missing or inaccurate information is slow, inefficient, and prone to operational delays.\n\n### The Solution (How it works)\n\nTo address these challenges, an automated communication flow has been integrated directly within the Supply Units application. This flow sends structured and targeted emails to partners whenever corrections or additional information are required. Key characteristics of this solution include:\n\n- Automated triggering of emails whenever clarification or data correction is necessary.\n- Clear and precise descriptions highlighting the missing or incorrect information.\n- Direct links embedded within the emails that navigate the partner to the exact section in the platform that requires attention or action.\n\nThis structured approach centralizes communication and guides partners to provide accurate and timely responses within a single platform, eliminating disparate messaging and enhancing accountability.\n\n### Expected Impact\n\nBy systematizing partner communication around automated and centralized emails, the entire clarification cycle is expedited and made more transparent. The anticipated benefits for Supply Analysts and the overall operation include:\n\n- Significant reduction in the time required to achieve unit readiness by rapidly addressing information gaps.\n- Accelerated resolution of missing or incorrect data through clear and actionable guidance.\n- Decrease in the need for manual follow-ups, freeing up operational resources for other critical tasks.\n\nThis technical enhancement fosters a more efficient supply process, improving collaboration with partners and operational throughput."
+    }
+  }
+}

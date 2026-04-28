@@ -1,0 +1,153 @@
+---
+version: 1.0
+owner: Vistral Lab
+lastUpdated: 2026-02-02
+glob: ["**/components/**", "**/*.css", "**/app/**/*.tsx"]
+description: "Design system rules - Prophero tokens, component patterns, and styling"
+---
+
+# Vistral Lab - Design System Rules
+
+## Prophero Design System
+
+### Storybook Reference
+
+**Always consult:** [Prophero React Design System](https://vistral-design-system.vercel.app/?path=/docs/introduction--docs)
+
+Example: [Alert Component](https://react.design.prophero.com/?path=/docs/components-alert--docs)
+
+Use Storybook to:
+- Check component variants and props
+- See usage examples
+- Understand design patterns
+- Verify accessibility features
+
+### Design Tokens
+
+**Location:** `app/prophero.css`
+
+**Variables CSS:** Prefijo `--prophero-*`
+- Colors: `--prophero-blue-500`, `--prophero-gray-900`
+- Spacing: `--prophero-margin-md`, `--prophero-gutter-lg`
+- Radius: `--prophero-radius-lg`
+- Typography: Defined in `prophero.css`
+
+**Usage:**
+- Use CSS variables for dynamic values
+- Use Tailwind classes when possible
+- Constants from `lib/constants.ts` for breakpoints/spacing
+
+### Grid Responsivo
+
+**Breakpoints:** Defined in `lib/constants.ts` and `prophero.css`
+- XS (<576px): Margin 20px, Gutter 12px
+- SM (577px-768px): Margin 32px, Gutter 12px
+- MD (769px-992px): Margin 40px, Gutter 16px
+- LG (993px-1199px): Margin 80px, Gutter 28px
+- XL (1200px-1400px): Margin 100px, Gutter 32px
+- XXL (>1400px): Margin 112px (centered, max-width 1920px), Gutter 32px
+
+**CSS Classes:**
+- `container-margin` - Responsive container margins
+- `gutter` - Responsive spacing between grid items
+
+**CSS Variables:**
+- `var(--prophero-margin-xs)` through `var(--prophero-margin-xxl)`
+- `var(--prophero-gutter-xs)` through `var(--prophero-gutter-xxl)`
+
+**TypeScript Constants:**
+- Import from `@/lib/constants`: `BREAKPOINTS`, `SPACING`
+
+### Theme Configuration
+
+**File:** `app/globals.css`
+
+- Imports Tailwind and `prophero.css`
+- `@theme inline` maps variables to Tailwind
+- Dark mode support via `.dark` class
+
+## Component Patterns
+
+### Class Utilities
+
+**Always use `cn()` from `@/lib/utils`:**
+```typescript
+import { cn } from "@/lib/utils"
+
+// ✅ CORRECT
+<div className={cn("base-class", condition && "conditional-class")}>
+
+// ❌ WRONG
+<div className={"base-class " + (condition ? "conditional-class" : "")}>
+```
+
+### Component Variants (CVA)
+
+**Pattern for variant-based components:**
+```typescript
+import { cva, type VariantProps } from "class-variance-authority"
+import { cn } from "@/lib/utils"
+
+const componentVariants = cva(
+  "base-classes",
+  {
+    variants: {
+      variant: {
+        default: "default-classes",
+        secondary: "secondary-classes",
+      },
+      size: {
+        sm: "small-classes",
+        md: "medium-classes",
+      },
+    },
+    defaultVariants: {
+      variant: "default",
+      size: "md",
+    },
+  }
+)
+
+interface ComponentProps extends VariantProps<typeof componentVariants> {
+  className?: string
+  // ... other props
+}
+
+export function Component({ variant, size, className, ...props }: ComponentProps) {
+  return (
+    <div className={cn(componentVariants({ variant, size, className }))} {...props} />
+  )
+}
+```
+
+### Refs
+
+**Components wrapping native elements MUST use `forwardRef`:**
+```typescript
+import { forwardRef } from "react"
+
+const Button = forwardRef<HTMLButtonElement, ButtonProps>(
+  ({ className, ...props }, ref) => {
+    return (
+      <button ref={ref} className={cn(buttonVariants({ className }))} {...props} />
+    )
+  }
+)
+Button.displayName = "Button"
+```
+
+### Accessibility
+
+- Use Radix UI primitives for keyboard navigation, focus management, ARIA
+- Don't reinvent modals, selects, dropdowns - use Radix components
+- Ensure proper focus order and keyboard shortcuts
+- Test with screen readers
+
+### Testing Expectations
+
+When modifying components:
+- Verify responsive behavior at different breakpoints
+- Check dark mode appearance
+- Test keyboard navigation
+- Verify ARIA attributes are correct
+- Suggest manual visual testing for UI changes

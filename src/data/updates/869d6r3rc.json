@@ -1,0 +1,24 @@
+{
+  "id": "869d6r3rc",
+  "date": "2026-01-15",
+  "module": "AI Squad",
+  "author": "Ignacio De La Cuba",
+  "departments": {
+    "ops": [],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "",
+    "thumbnailUrl": "/updates/869d6r3rc.png"
+  },
+  "content": {
+    "es": {
+      "tldr": "Precios de venta y alquiler en InvestMap, ahora segmentados por nº de habitaciones y m².",
+      "body": "### Contexto y Problema\n\nLos precios de venta y alquiler en InvestMap se mostraban a nivel agregado de zona, sin distinguir tipologías de producto. Esa granularidad era insuficiente para hacer underwriting fino: un 1 dormitorio y un 3 dormitorios pueden tener rentabilidades muy distintas, y agrupar todos los m² en un único precio medio enmascaraba diferencias clave entre productos.\n\n### La Solución: Precios segmentados por habitaciones y m²\n\nHemos enriquecido el dataset de InvestMap añadiendo **granularidad por nº de habitaciones y por tramos de superficie** tanto en precios de venta como en precios de alquiler.\n\n- **Segmentación por habitaciones:** precios desglosados por 1, 2, 3 y 4+ dormitorios, lo que permite analizar el producto al nivel real en el que se compra y se alquila.\n- **Segmentación por m²:** tramos de superficie que reflejan cómo se comporta el mercado para producto pequeño, medio y grande.\n- **Disponible en venta y alquiler:** la misma granularidad se aplica a ambos lados del mercado, lo que habilita lecturas precisas de rentabilidad por tipología.\n- **Coherente con el resto de InvestMap:** los nuevos cortes están integrados en las vistas de zona, comparador e informes, sin duplicar fuentes de datos.\n\n### Impacto Esperado\n\n- **Underwriting por tipología:** el equipo de inversión puede modelar la rentabilidad real del producto que va a comprar, no la media de la zona.\n- **Estrategia de pricing más fina:** asset management dispone de referencias de mercado por tipo de unidad, mejorando la fijación de rentas.\n- **Mejor matching producto-mercado:** ayuda a decidir qué tipología tiene mejor encaje en cada zona.\n- **Tesis de inversión más sólidas:** las decisiones se apoyan en cortes de mercado más cercanos al activo concreto, reduciendo el riesgo de sorpresa en operación."
+    },
+    "en": {
+      "tldr": "InvestMap sale and rental prices are now broken down by number of rooms and m².",
+      "body": "### Context and Problem\n\nSale and rental prices in InvestMap were shown at the aggregated zone level, without distinguishing product typologies. That granularity was not enough for sharp underwriting: a 1-bedroom and a 3-bedroom can have very different yields, and grouping all m² into a single average price masked key differences across product types.\n\n### The Solution: Prices Segmented by Rooms and m²\n\nWe have enriched the InvestMap dataset by adding **granularity by number of rooms and by size buckets** to both sale and rental prices.\n\n- **Segmentation by rooms:** prices broken down by 1, 2, 3 and 4+ bedrooms, allowing analysis of the product at the real level at which it is bought and rented.\n- **Segmentation by m²:** size buckets that capture how the market behaves for small, mid and large product.\n- **Available for sale and rental:** the same granularity applies to both sides of the market, enabling precise yield readings per typology.\n- **Consistent across InvestMap:** the new cuts are integrated in the zone views, comparator and reports, without duplicating data sources.\n\n### Expected Impact\n\n- **Underwriting per typology:** the investment team can model the real yield of the product they are about to buy, not the zone average.\n- **Sharper pricing strategy:** asset management gets market references per unit type, improving rent setting.\n- **Better product-market matching:** helps decide which typology has the best fit in each area.\n- **Stronger investment theses:** decisions rely on market cuts closer to the actual asset, reducing the risk of surprises during operation."
+    }
+  }
+}

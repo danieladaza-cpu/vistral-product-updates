@@ -1,0 +1,25 @@
+{
+  "id": "869d2wvzq",
+  "date": "2026-04-28",
+  "author": "Ignacio De La Cuba",
+  "module": "AI Squad",
+  "departments": {
+    "ops": [],
+    "rev": []
+  },
+  "media": {
+    "videoUrl": "",
+    "thumbnailUrl": "https://drive.google.com/file/d/1Wld7OQI8SJ7ybKEKTQ9stm40VL98Iwbg/view?usp=drive_link"
+  },
+  "moreInfoUrl": "",
+  "content": {
+    "es": {
+      "tldr": "Rediseño UX integral con navegación mejorada, funciones de mapa y filtros temporales.",
+      "body": "### Nueva Interfaz Mejorada: Rediseño Completo de UX\n\nLa última versión presenta una interfaz de usuario completamente rediseñada, orientada a optimizar la usabilidad y la eficiencia. Este rediseño integral de la experiencia de usuario se centra en ofrecer un entorno más intuitivo y fluido, adaptado a los flujos de trabajo y patrones de consumo de datos de los usuarios.\n\n#### Navegación Mejorada\n\nSe ha reestructurado el sistema de navegación para facilitar un acceso más ágil a las funcionalidades y secciones más relevantes. La interfaz ahora permite trayectorias de uso más claras y directas, reduciendo la carga cognitiva y el esfuerzo requerido para localizar herramientas y conjuntos de datos específicos.\n\n#### Integración Avanzada del Mapa\n\nLa funcionalidad del mapa ha sido optimizada con capacidades interactivas avanzadas, que posibilitan un análisis espacial más preciso. Las mejoras incluyen un mejor renderizado, tiempos de carga optimizados y elementos visuales enriquecidos para facilitar la interpretación geográfica.\n\n#### Secciones de Contenido Organizadas\n\nLas secciones de contenido se han reorganizado cuidadosamente para promover agrupaciones lógicas y una mayor claridad. Esta estructura facilita que los usuarios identifiquen rápidamente conjuntos de información pertinentes, agilizando así la toma de decisiones.\n\n#### Filtros Temporales\n\nSe han incorporado filtros temporales versátiles para apoyar el análisis de datos en función del tiempo. Estos filtros permiten segmentar y examinar conjuntos de datos en marcos temporales personalizables, facilitando la identificación de tendencias y patrones específicos.\n\n#### Ampliación de Datos Disponibles\n\nLa plataforma ahora ofrece una gama más amplia de puntos de datos dentro de la interfaz, lo que posibilita análisis más profundos y capacidades de generación de informes más completas. Esta enriquecida disponibilidad de datos respalda casos de uso avanzados y favorece decisiones más fundamentadas.\n\nEn conjunto, este rediseño de la interfaz está orientado a mejorar el compromiso del usuario y la productividad operativa, proporcionando una experiencia más centrada en el usuario, funcional y basada en datos."
+    },
+    "en": {
+      "tldr": "Comprehensive UX overhaul with enhanced navigation, map features, and data filters.",
+      "body": "### New Improved Interface: Complete UX Redesign\n\nOur latest release introduces a fully reimagined user interface designed to significantly enhance usability and efficiency. This comprehensive UX overhaul focuses on delivering a more intuitive and streamlined experience tailored to user workflows and data consumption patterns.\n\n#### Enhanced Navigation\n\nWe have restructured the navigation system to promote easier access to key features and sections. The interface now supports more straightforward pathways between different functional areas, reducing cognitive load and minimizing user effort in locating pertinent tools and data sets.\n\n#### Improved Map Integration\n\nThe updated map functionality offers advanced interactive capabilities, enabling users to analyze spatial data with greater precision. Enhancements include refined map rendering, optimized load times, and enriched visual cues to facilitate better geographic context interpretation.\n\n#### Organized Content Sections\n\nContent sections have been meticulously reorganized to promote logical grouping and clarity. This structural refinement aids users in quickly identifying relevant information clusters, thereby streamlining the decision-making process.\n\n#### Time-Based Filters\n\nTo support temporal data analysis, we have incorporated versatile time filters. These filters allow users to rapidly segment and examine datasets across customizable timeframes, enabling more targeted insights and trend identification.\n\n#### Expanded Data Availability\n\nOur platform now exposes a wider range of data points within the interface, enabling deeper analysis and more comprehensive reporting capabilities. The increased data richness supports advanced use cases and facilitates more informed decisions.\n\nOverall, this interface redesign is directed at improving user engagement and operational productivity by providing a more user-centric, functional, and data-driven platform experience."
+    }
+  }
+}

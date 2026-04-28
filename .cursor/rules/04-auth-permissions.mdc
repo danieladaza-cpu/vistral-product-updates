@@ -1,0 +1,69 @@
+---
+version: 1.0
+owner: Vistral Lab
+lastUpdated: 2026-02-26
+glob: ["**/lib/auth/**", "**/app/layout.tsx", "**/app/**/layout.tsx"]
+alwaysApply: false
+description: "Autenticación, roles AppRole, permisos centralizados y layout raíz"
+---
+
+# Auth y Permisos – Vistral Lab
+
+## Capas de Auth
+
+1. **Supabase Auth** — sesión y JWT
+2. **`SupabaseAuthProvider`** (`lib/auth/`) — contexto de sesión
+3. **`AppAuthProvider`** (`lib/auth/`) — roles de app, lee `user_roles` de DB
+
+## Roles
+
+- Definidos en DB como enum: `Database['public']['Enums']['app_role']`
+- Valores típicos: `supply_partner`, `supply_analyst`, `supply_admin`
+- **NUNCA hardcodear roles como strings** — siempre usar el tipo `AppRole`
+
+```ts
+// ✅ CORRECTO
+import type { AppRole } from '@/lib/auth'
+const isAdmin = (role: AppRole) => role === 'supply_admin'
+
+// ❌ INCORRECTO
+if (role === 'supply_admin') { ... }  // sin tipar
+```
+
+## Permisos
+
+- Lógica centralizada en `lib/auth/permissions.ts`
+- Funciones: `canViewProperty`, `canEditProperty`, etc.
+- **NUNCA duplicar lógica de permisos** en páginas o componentes
+
+```ts
+// ✅ CORRECTO
+import { canEditProperty } from '@/lib/auth/permissions'
+if (canEditProperty(role, property)) { ... }
+```
+
+## Layout Raíz
+
+```tsx
+// app/layout.tsx
+export default function RootLayout({ children }) {
+  return (
+    <ThemeProvider>
+      <I18nProvider>
+        <SupabaseAuthProvider>
+          <AppAuthProvider>
+            {children}
+            <Toaster />
+          </AppAuthProvider>
+        </SupabaseAuthProvider>
+      </I18nProvider>
+    </ThemeProvider>
+  )
+}
+```
+
+## Hook de Auth
+
+```ts
+const { user, role, hasRole, hasAnyRole, isAdmin } = useAppAuth()
+```
